@@ -1,0 +1,13 @@
+ipdb-rust
+
+This Rust implementation is based on the IPDB format and API in:
+https://github.com/ipipdotnet/ipdb-go
+Upstream author: ipipdotnet / IPIP.net
+Upstream license: Apache License, Version 2.0
+Reference revision: a6a2f5d964c9a12f53616571fd62607a92c6f508
+
+Changes: rewritten in Rust with checked byte access, typed field mapping,
+borrowed lookup results, and explicit error handling.
+
+tests/fixtures/go_expected.json was generated from city.free.ipdb at that
+upstream revision. The database itself is not distributed with this project.

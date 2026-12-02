@@ -1,0 +1,13 @@
+[package]
+name = "ipdb-rust"
+version = "0.1.0"
+edition = "2024"
+description = "Rust reader for the IPIP.net IPDB database format"
+license = "Apache-2.0"
+
+[lib]
+name = "ipdb"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
